@@ -14,11 +14,12 @@
 
 ---
 
-## 🤖 AI-инструменты и аудио
+## 🤖 AI-инструменты (Headless Rust + MCP)
 
 | Проект | Описание | Сборка / Стек |
 | --- | --- | --- |
 | **[🎛️ AgentDAW](https://github.com/romamuravey/AgentDAW)** | **Headless DAW и процедурный SFX-синтезатор для ИИ-агентов (~414 КБ).** Без GUI и без зависимостей: декларативный `song.json`, чистый Rust DSP, бесшовные игровые лупы (`< -40 dB`), адаптивные стемы (`build`/`battle`), встроенный анализатор микса и **MCP-сервер** (`agentdaw mcp`). | **[⬇ Скачать .exe](https://github.com/romamuravey/AgentDAW/releases)** · `Rust` `DSP` `MCP` |
+| **[🎨 AgentSprite](https://github.com/romamuravey/AgentSprite)** | **Headless 2.5D SDF PBR-рендерер спрайтов и анализатор качества для ИИ-агентов (~497.5 КБ).** Heightmap + Sobel Normal + Cook-Torrance/GGX PBR + 2D Bloom, 4× SSAA, 20 PBR-материалов, раздельные слои (`base`/`turret`), контакт-шиты и встроенный **MCP-сервер** (`agentsprite mcp`). | **[⬇ Скачать .exe](https://github.com/romamuravey/AgentSprite/releases)** · `Rust` `PBR/SDF` `MCP` |
 
 ---
 
@@ -48,7 +49,7 @@
 3. Запусти **`install.bat`** (создаст изолированное окружение `.venv` и сам скачает зависимости).
 4. Запускай программу через соответствующий **`*.bat`** файл!
 
-*(Для `AgentDAW`, `HotA-Earth-Advisor` и `Kotamon-Mod` готовые `.exe` сборки уже лежат в разделе **Releases** — ничего устанавливать не нужно!)*
+*(Для `AgentDAW`, `AgentSprite`, `HotA-Earth-Advisor` и `Kotamon-Mod` готовые `.exe` сборки уже лежат в разделе **Releases** — ничего устанавливать не нужно!)*
 
 ---
 
