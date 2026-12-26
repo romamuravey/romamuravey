@@ -8,18 +8,20 @@
 ![Rust](https://img.shields.io/badge/Rust-2021-orange?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-8b5cf6?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B20-MSVC-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Servers-009688?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Creative%20Suite%20v1.0.0-009688?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🤖 AI-инструменты (Headless Rust + MCP)
+## 🤖 MCP Creative Suite for AI Agents (`v1.0.0`)
 
-| Проект | Описание | Сборка / Стек |
+Полная связка **аудио + 2D/2.5D-арт** для ИИ-агентов (Claude Desktop, Cursor, Windsurf, Antigravity) — два автономных Rust-бинарника общим весом **< 1.2 МБ**, без GUI и без внешних зависимостей:
+
+| Проект | Возможности `v1.0.0` | Релиз / Стек |
 | --- | --- | --- |
-| **[🎛️ AgentDAW](https://github.com/romamuravey/AgentDAW)** | **Headless DAW и процедурный SFX-синтезатор для ИИ-агентов (~414 КБ).** Без GUI и без зависимостей: декларативный `song.json`, чистый Rust DSP, бесшовные игровые лупы (`< -40 dB`), адаптивные стемы (`build`/`battle`), встроенный анализатор микса и **MCP-сервер** (`agentdaw mcp`). | **[⬇ Скачать .exe](https://github.com/romamuravey/AgentDAW/releases)** · `Rust` `DSP` `MCP` |
-| **[🎨 AgentSprite](https://github.com/romamuravey/AgentSprite)** | **Headless 2.5D SDF PBR-рендерер спрайтов и анализатор качества для ИИ-агентов (~497.5 КБ).** Heightmap + Sobel Normal + Cook-Torrance/GGX PBR + 2D Bloom, 4× SSAA, 20 PBR-материалов, раздельные слои (`base`/`turret`), контакт-шиты и встроенный **MCP-сервер** (`agentsprite mcp`). | **[⬇ Скачать .exe](https://github.com/romamuravey/AgentSprite/releases)** · `Rust` `PBR/SDF` `MCP` |
+| **[🎛️ AgentDAW](https://github.com/romamuravey/AgentDAW)** | **Универсальный headless DAW (~574.5 КБ).** SoundFont2 (`.sf2` через `rustysynth`), физическое моделирование (`karplus_strong`, `modal_bell`), 8-bit `chiptune`, любые размеры (`3/4`, `5/4`, `7/8`), `humanize`, темповые карты, экспорт MIDI Type 1 (`.mid`), стемы, процедурные SFX и **7 MCP-инструментов**. | **[⬇ v1.0.0 (.exe)](https://github.com/romamuravey/AgentDAW/releases/tag/v1.0.0)** · `Rust` `DSP` `MCP` |
+| **[🎨 AgentSprite](https://github.com/romamuravey/AgentSprite)** | **Универсальный headless 2D/2.5D генератор ассетов (~608 КБ).** 4 стиля (`pbr_25d`, `pixel_art`, `cel_shaded`, `isometric`), органические SDF (`spline_polygon`, `bezier_stroke`, `smooth_union`), 28 материалов, 6 процедурных текстур, бесшовные тайлы (`seamless: true`), покадровые анимации в спрайтшит + JSON и **7 MCP-инструментов**. | **[⬇ v1.0.0 (.exe)](https://github.com/romamuravey/AgentSprite/releases/tag/v1.0.0)** · `Rust` `SDF/PBR` `MCP` |
 
 ---
 
